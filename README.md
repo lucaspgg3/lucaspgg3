@@ -1,8 +1,10 @@
 # Olá! Eu sou o Lucas Vinícius 👨🏻‍💻
 
-Sou desenvolvedor full stack formado em Engenharia de Computação pelo UniCEUB em 2020. Possuo uma boa experiência criando aplicações web, especialmente com Angular e outras tecnologias modernas. Tenho um conjunto diversificado de habilidades técnicas e trabalhei tanto no setor público quanto no privado, atuando em projetos importantes e desafiadores.
+Sou desenvolvedor Full Stack, formado em Engenharia de Computação pelo UniCEUB em 2020, com experiência no desenvolvimento de aplicações web, especialmente utilizando Angular e outras tecnologias modernas. Possuo também experiência no desenvolvimento de soluções de automação, envolvendo a criação de scripts, integração entre sistemas, automatização de processos e implementação de rotinas para otimizar fluxos de trabalho, reduzir atividades manuais e aumentar a eficiência operacional.
 
-Durante minha trajetória profissional, ajudei a criar soluções escaláveis, melhorando o desempenho e a experiência dos usuários. Trabalho bem com equipes multidisciplinares, conectando a tecnologia com o que o negócio precisa para adicionar valor aos produtos digitais.
+Ao longo da minha trajetória profissional, atuei em projetos nos setores público e privado, participando do desenvolvimento de soluções escaláveis e da implementação de funcionalidades que contribuem para a melhoria do desempenho, da confiabilidade e da experiência dos usuários. Minha atuação abrange desde o desenvolvimento de interfaces e regras de negócio até a integração de serviços, processamento de dados e automação de tarefas.
+
+Tenho facilidade para trabalhar em equipes multidisciplinares, buscando conectar soluções tecnológicas às necessidades do negócio, sempre com foco em qualidade de código, eficiência, escalabilidade e geração de valor para os produtos digitais.
 
 ---
 
@@ -24,7 +26,7 @@ Durante minha trajetória profissional, ajudei a criar soluções escaláveis, m
 
 > Participação no maior hackathon do mundo, atuando na resolução colaborativa de desafios globais com uso de tecnologia e inovação.
 
-* Sistema desktop para clínica médica (Java):
+* Sistema desktop para clínica médica (full stack):
 
 > Desenvolvimento completo do sistema desktop, incluindo implementação do código e documentação técnica para apoio à gestão interna de clínica médica.
 
