@@ -1,10 +1,14 @@
 # Olá! Eu sou o Lucas Vinícius 👨🏻‍💻
 
-Sou desenvolvedor Full Stack, formado em Engenharia de Computação pelo UniCEUB em 2020, com experiência no desenvolvimento de aplicações web, especialmente utilizando Angular e outras tecnologias modernas. Possuo também experiência no desenvolvimento de soluções de automação, envolvendo a criação de scripts, integração entre sistemas, automatização de processos e implementação de rotinas para otimizar fluxos de trabalho, reduzir atividades manuais e aumentar a eficiência operacional.
+Sou Engenheiro de Computação (full stack) com 9 anos de experiência no desenvolvimento de aplicações web, especialmente utilizando Angular e outras tecnologias modernas. Possuo também experiência no desenvolvimento de soluções de automação, envolvendo a criação de scripts, integração entre sistemas, automação de processos e implementação de rotinas para otimizar fluxos de trabalho, reduzir atividades manuais e aumentar a eficiência operacional.
 
-Ao longo da minha trajetória profissional, atuei em projetos nos setores público e privado, participando do desenvolvimento de soluções escaláveis e da implementação de funcionalidades que contribuem para a melhoria do desempenho, da confiabilidade e da experiência dos usuários. Minha atuação abrange desde o desenvolvimento de interfaces e regras de negócio até a integração de serviços, processamento de dados e automação de tarefas.
+Ao longo da minha trajetória profissional atuei em projetos nos setores público e privado, atuando em sites de notícia de alcance nacional, no Tribunal de Justiça de São Paulo, nas Casas Bahia e entre outros, participando do desenvolvimento de soluções escaláveis e da implementação de funcionalidades que contribuem para a melhoria do desempenho, da confiabilidade e da experiência dos usuários. Minha atuação abrange desde o desenvolvimento de interfaces e regras de negócio até a integração de serviços, processamento de dados e automação de tarefas.
 
-Tenho facilidade para trabalhar em equipes multidisciplinares, buscando conectar soluções tecnológicas às necessidades do negócio, sempre com foco em qualidade de código, eficiência, escalabilidade e geração de valor para os produtos digitais.
+Possuo facilidade para trabalhar em equipes multidisciplinares, buscando conectar soluções tecnológicas às necessidades do negócio, sempre com foco em qualidade de código, eficiência, escalabilidade e geração de valor para os produtos digitais.
+
+Tenho uma abordagem prática e proativa, aliada à capacidade de enxergar o todo e conectar decisões técnicas aos objetivos do negócio. Busco contribuir em ambientes que incentivem a qualidade da engenharia, a eficiência nas entregas, a simplificação de processos e o desenvolvimento de soluções escaláveis e sustentáveis.
+
+Meu objetivo é atuar em equipes nas quais eu possa contribuir de forma significativa, participando de decisões arquiteturais, assumindo responsabilidades de ponta a ponta, compartilhando conhecimento e impulsionando a melhoria contínua dos produtos e processos.
 
 ---
 
